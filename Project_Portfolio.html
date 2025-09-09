@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #121212;
+      color: #e0e0e0;
+    }
+
+    header {
+      text-align: center;
+      padding: 50px 20px;
+      background: #1a1a1a;
+      border-bottom: 2px solid #4db6ac; /* teal accent */
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: #4db6ac;
+    }
+
+    header p {
+      margin: 10px 0 0;
+      color: #aaa;
+      font-size: 1.1rem;
+    }
+
+    nav {
+      margin-top: 20px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #4db6ac;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #80cbc4;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #4db6ac;
+      border-bottom: 2px solid #4db6ac;
+      padding-bottom: 5px;
+      margin-bottom: 20px;
+    }
+
+    .project {
+      background: #1e1e1e;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 10px;
+      border: 1px solid #333;
+      transition: transform 0.2s;
+    }
+
+    .project:hover {
+      transform: scale(1.02);
+      border-color: #4db6ac;
+    }
+
+    .project strong {
+      color: #fff;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1a1a1a;
+      border-top: 2px solid #4db6ac;
+      color: #aaa;
+      margin-top: 30px;
+    }
+
+    a {
+      color: #4db6ac;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* 📱 Mobile */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      nav {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Safrin Shibana  A</h1>
+    <p>Aspiring Full-Stack Developer 🚀</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I’m learning web development and building projects step by step. 
+    I enjoy coding, problem solving, and creating useful apps.I enjoy building small projects like to-do apps and portfolio websites.  
+    My goal is to become a skilled developer and work on real-world projects.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+      <strong>To-Do List App</strong><br>
+      A simple task manager app with add, complete, and delete features.  
+      <br><a href="https://SafrinShibana.github.io/To-Do-List/" target="_blank">🔗 View Project</a>
+    </div>
+
+    <div class="project">
+      <strong>Portfolio Website</strong><br>
+      This very site you’re looking at!  
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:safrinshibana311@gmail.com">safrinshibana311@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/SafrinShibana" target="_blank">github.com/SafrinShibana</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Safrin Shibana | Built with 💻 and ☕</p>
+  </footer>
+
+</body>
+</html>
